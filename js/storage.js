@@ -1,0 +1,1 @@
+const KEY="firewall-runner-best-score";export function getBestScore(){try{return Number(localStorage.getItem(KEY))||0;}catch{return 0;}}export function saveBestScore(score){try{if(score>getBestScore())localStorage.setItem(KEY,String(score));}catch{}}
