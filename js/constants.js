@@ -1,0 +1,1 @@
+export const WIDTH=960;export const HEIGHT=540;export const PLAYER_START={x:155,y:270};export const MAX_HEALTH=3;export const COLORS={cyan:"#42e8ff",green:"#55f5b2",red:"#ff5578",purple:"#9a5cff"};
