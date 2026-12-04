@@ -1,0 +1,1 @@
+export function createState(levelIndex=0){return{levelIndex,player:{x:155,y:270,r:17,speed:310,health:3,invulnerable:0},packets:[],bullets:[],barriers:[],particles:[],score:0,progress:0,elapsed:0,timeLeft:0,spawnClock:0,barrierClock:0,fireCooldown:0,status:"ready",distance:0};}
